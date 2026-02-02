@@ -1,0 +1,57 @@
+/* Red Rose */
+@import url('https://fonts.googleapis.com/css2?family=Red+Rose:wght@300..700&display=swap');
+
+
+.container {
+    /* display: flex; */
+    align-items: center;
+    padding: 5px 100px;
+    margin-left: 132px;
+}
+.section{
+    display: flex;
+    gap: 73px;
+}
+.images {
+    width: 421px;
+    height: 577px;
+    margin-top: 60px;
+}
+.text{
+    margin-bottom: 65px;
+}
+.text h1 {
+    width: 752px;
+    height: 258px;
+    font-family: "Red Rose", serif;
+    font-weight: 700;
+    font-size: 115px;
+    margin-bottom: 40px;
+}
+.paragraf_text{
+    width: 451px;
+    height: 99px;
+    font-size: 22px;
+}
+.span_text{
+    color: orange;
+}
+.first_btn{
+    width: 181px;
+    height: 64px;
+    border: 2px solid #FF9D0B;
+    border-radius: 38px;
+    background-color: transparent;
+    margin-left: 10px;
+}
+.second_btn{
+    width: 151px;
+    height: 64px;
+    background-color: #FF9D0B;
+    border-radius: 38px;
+    border: none;
+    color: #fff;
+    font-family: cursive;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
