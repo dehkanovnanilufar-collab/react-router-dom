@@ -30,7 +30,8 @@ const Header = () => {
             </nav>
             <button className='btn'> Login in</button>
 
-        </header>    )
+        </header>   
+         )
 }
 
 export default Header

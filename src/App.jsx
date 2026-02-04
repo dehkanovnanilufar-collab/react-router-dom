@@ -3,6 +3,7 @@ import Banner from './components/banner/Banner'
 import Practice from './components/parctice/Practice'
 import Gym from './components/gym/Gym'
 import Membership from './components/membership/Membership'
+import Cards from './components/cards/Cards'
 
 const App = () => {
   return (
@@ -12,6 +13,7 @@ const App = () => {
       <Practice />
       <Gym />
       <Membership />
+      <Cards/>
         {/* <Routes> */}
           {/* <Route path="/" element={<Home />} /> */}
           {/* <Route path="/gym" element={<Gym />} />
